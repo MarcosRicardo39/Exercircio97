@@ -1,1 +1,29 @@
-﻿Console.WriteLine("Hello, World!");
+﻿global using System;
+global using System.Collections.Generic;
+global using System.IO;
+global using System.Linq;
+global using System.Net.Http;
+global using System.Threading;
+global using System.Threading.Tasks;
+
+namespace Exercircio97;
+
+public class Program
+{
+
+    public static void Main()
+    {
+
+
+
+
+    }
+
+
+
+
+
+
+}
+
+
