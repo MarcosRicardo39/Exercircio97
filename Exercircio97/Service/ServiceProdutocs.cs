@@ -4,7 +4,19 @@ using System.Text;
 
 namespace Exercircio97.Service
 {
-    internal class ServiceProdutocs
+    public class ServiceProdutocs
     {
+        public void CalcularProduto()
+        {
+
+        }
+
+        public void MostrarResultadoProduto()
+        {
+
+
+        }
+
+
     }
 }
